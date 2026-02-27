@@ -1,0 +1,6 @@
+name: expansePrison
+version: '1.0'
+main: org.fc.expansePrison.ExpansePrison
+api-version: '1.21'
+authors: [ Neel Sharma ]
+description: The Expanse!
